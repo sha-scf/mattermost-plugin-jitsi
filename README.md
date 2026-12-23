@@ -2,6 +2,12 @@
 
 **This repository is community supported and not maintained by Mattermost. Mattermost disclaims liability for integrations, including Third Party Integrations and Mattermost Integrations. Integrations may be modified or discontinued at any time.**
 
+# RSA JWT fork (v2.1.1-RSA)
+
+> **Note:** This is a fork of the [Mattermost Jitsi plugin](https://github.com/mattermost-community/mattermost-plugin-jitsi) (v2.1.0) modified to use **RS256 (RSA key pair)** JWT authentication instead of HS256 (app ID + shared secret). This is required for **Jitsi as a Service (JaaS)**, which only supports RSA signing keys.
+>
+> Instead of an **App Secret**, configure an **App ID** together with a PEM encoded **RSA private key** (in **System Console > Plugins > Jitsi > Private Key for JWT Authentication**) that matches the RSA public key registered with your Jitsi server. All other configuration is unchanged. See the [JaaS authentication documentation](https://jaas.8x8.vc/docs/manage/jwt-authentication) for details on generating and registering RSA keys.
+
 # Mattermost Jitsi Plugin (Beta)
 
 [![Build Status](https://img.shields.io/circleci/project/github/mattermost/mattermost-plugin-jitsi/master)](https://circleci.com/gh/mattermost/mattermost-plugin-jitsi)
